@@ -1,4 +1,5 @@
 import { NextResponse } from "next/server";
+import { appendCreatorApplicationToSheet } from "@/lib/googleSheets";
 
 export async function POST(req: Request) {
   try {
@@ -28,13 +29,12 @@ export async function POST(req: Request) {
 
     if (!consent) {
       return NextResponse.json(
-        { error: "Consent to the privacy policy is required." },
+        { error: "Consent to the privacy statement is required." },
         { status: 400 }
       );
     }
 
     const payload = {
-      token: process.env.CREATOR_SHEET_TOKEN || process.env.TOKEN || "",
       name: String(name).trim(),
       email: String(email).trim(),
       whatsapp: String(whatsapp).trim(),
@@ -47,48 +47,39 @@ export async function POST(req: Request) {
       wants: Array.isArray(wants) ? wants : [],
       goals: String(goals || "").trim(),
       consent: Boolean(consent),
-      timestamp: new Date().toISOString(),
     };
 
-    // 1. Forward to Google Sheets Webhook (Apps Script) if configured
-    const sheetUrl =
-      process.env.CREATOR_SHEET_WEBHOOK_URL ||
-      process.env.CREATOR_SHEETS_ENDPOINT;
-
-    if (sheetUrl) {
-      try {
-        await fetch(sheetUrl, {
-          method: "POST",
-          headers: { "Content-Type": "application/json" },
-          body: JSON.stringify(payload),
-        });
-      } catch (sheetErr) {
-        console.error("Non-fatal: Sheet webhook error:", sheetErr);
-      }
+    // 1. Append to Google Sheet using Service Account via Google Sheets API (Columns A to R)
+    const sheetResult = await appendCreatorApplicationToSheet(payload);
+    if (!sheetResult.success && sheetResult.reason !== "CREDENTIALS_NOT_SET") {
+      console.warn("[Google Sheets API] Non-fatal notice:", sheetResult.reason);
     }
 
-    // 2. Forward to Founder Email Bot if configured
+    // 2. Forward to Founder Email Bot if APPLICATION_ENDPOINT is configured
     const emailEndpoint = process.env.APPLICATION_ENDPOINT;
     if (emailEndpoint) {
       try {
         await fetch(emailEndpoint, {
           method: "POST",
           headers: { "Content-Type": "application/json" },
-          body: JSON.stringify(payload),
+          body: JSON.stringify({
+            ...payload,
+            timestamp: new Date().toISOString(),
+          }),
         });
-      } catch (botErr) {
-        console.error("Non-fatal: Email bot error:", botErr);
+      } catch (botErr: any) {
+        console.error("Non-fatal: Email bot forwarding error:", botErr?.message || botErr);
       }
     }
 
     // Server-side audit log without analytics leaking
-    console.info(`[Creator Application] Received for: ${payload.handle} (${payload.platform})`);
+    console.info(`[Creator Application] Received application for handle: ${payload.handle}`);
 
     return NextResponse.json({
       success: true,
       message: "Thanks. We have received your application and will be in touch.",
     });
-  } catch (error) {
+  } catch (error: any) {
     console.error("Creator application submission error:", error);
     return NextResponse.json(
       { error: "Server error processing application." },
