@@ -1,7 +1,7 @@
 import Link from "next/link";
 import Image from "next/image";
 import { siteConfig } from "@/data/siteConfig";
-import { ArrowUpRight, Mail, MessageCircle, MapPin, Instagram, Linkedin, Twitter } from "lucide-react";
+import { ArrowUpRight, Mail, MessageCircle, MapPin, Instagram, Linkedin } from "lucide-react";
 
 export function Footer() {
   return (
@@ -70,9 +70,15 @@ export function Footer() {
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-9 h-9 rounded-full bg-white/5 border border-white/10 flex items-center justify-center text-neutral-300 hover:text-[#FFAD32] hover:border-[#FFAD32]/40 transition-colors"
-                aria-label="X (Twitter)"
+                aria-label="X"
               >
-                <Twitter className="w-4 h-4" />
+                <svg
+                  viewBox="0 0 24 24"
+                  className="w-3.5 h-3.5 fill-current"
+                  aria-hidden="true"
+                >
+                  <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
+                </svg>
               </a>
             </div>
           </div>

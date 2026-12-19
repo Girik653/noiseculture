@@ -89,8 +89,8 @@ export const siteConfig: SiteConfig = {
     hours: "Monday – Friday: 10:00 AM – 7:00 PM IST",
   },
   socials: {
-    instagram: "https://www.instagram.com/noiiseculture/?hl=en",
-    linkedin: "https://www.linkedin.com/company/noise-culture/home/",
+    instagram: "https://www.instagram.com/allbirdsmedia/",
+    linkedin: "https://www.linkedin.com/company/allbirdsmedia/",
     twitter: "https://x.com/noiiseculture",
   },
   nav: [
