@@ -8,8 +8,8 @@ export interface SiteConfig {
   url: string;
   contact: {
     email: string;
-    phone: string;
-    phoneDisplay: string;
+    phone?: string;
+    phoneDisplay?: string;
     whatsapp?: string;
     address: {
       streetAddress: string;
@@ -59,8 +59,6 @@ export const siteConfig: SiteConfig = {
   url: "https://www.allbirdsmedia.com",
   contact: {
     email: "business@allbirdsmedia.com",
-    phone: "+919352569163",
-    phoneDisplay: "+91 93525 69163",
     address: {
       streetAddress: "Creative Hub, Cyber City, BKC & C-Scheme",
       city: "New Delhi, Mumbai & Jaipur",

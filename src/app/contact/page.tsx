@@ -63,23 +63,6 @@ export default function ContactPage() {
                     </div>
                   </div>
                 </a>
-
-                <a
-                  href={`tel:${siteConfig.contact.phone}`}
-                  className="flex items-center gap-4 p-4 rounded-2xl bg-black/50 border border-white/5 hover:border-[#FFAD32] transition-colors group"
-                >
-                  <div className="w-10 h-10 rounded-xl bg-white/5 flex items-center justify-center text-[#FFAD32] group-hover:scale-110 transition-transform shrink-0">
-                    <Clock className="w-5 h-5" />
-                  </div>
-                  <div>
-                    <div className="text-[10px] font-mono text-neutral-400 uppercase">
-                      Direct Agency Phone
-                    </div>
-                    <div className="text-sm font-mono text-white group-hover:text-[#FFAD32] transition-colors font-bold">
-                      {siteConfig.contact.phoneDisplay}
-                    </div>
-                  </div>
-                </a>
               </div>
 
               {/* Physical Studios */}

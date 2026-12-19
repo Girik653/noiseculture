@@ -151,7 +151,7 @@ export function ContactForm() {
             type="tel"
             value={formData.phone}
             onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
-            placeholder="+91 93525 69163"
+            placeholder="+91 98765 43210"
             className="w-full px-4 py-3 rounded-xl bg-black/60 border border-white/10 text-white placeholder-neutral-600 text-sm focus:outline-none focus:border-[#FFAD32] transition-colors"
           />
         </div>
