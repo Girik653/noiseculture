@@ -44,36 +44,36 @@ export function Navbar() {
           {/* Logo / Wordmark */}
           <Link
             href="/"
-            className="group flex items-center gap-2.5 sm:gap-3 focus:outline-none"
-            aria-label="NoiseCulture Home"
+            className="group flex items-center gap-3 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#FFAD32] rounded-md"
+            aria-label="All Birds Media"
           >
-            {/* Monogram Emblem Badge */}
-            <div className="relative w-8 h-8 sm:w-9 sm:h-9 rounded-lg overflow-hidden bg-black border border-white/10 flex items-center justify-center transition-transform duration-200 group-hover:scale-105 shadow-md shrink-0">
-              <Image
-                src="/brand/emblem-black-bg.png"
-                alt="NoiseCulture Emblem"
-                width={36}
-                height={26}
-                className="object-contain"
-                priority
-              />
-            </div>
+            {/* Bird Symbol (36px tall, natural aspect ratio 653x912) */}
+            <Image
+              src={
+                !isScrolled && isHome
+                  ? "/brand/all-birds-media/cropped/all-birds-media-symbol-light-bg.png"
+                  : "/brand/all-birds-media/cropped/all-birds-media-symbol-dark-bg.png"
+              }
+              alt=""
+              aria-hidden="true"
+              width={26}
+              height={36}
+              className="h-9 w-auto object-contain shrink-0 transition-transform duration-200 group-hover:scale-105"
+              priority
+            />
 
-            {/* Dynamic Adaptive Wordmark */}
-            <div className="relative h-6 sm:h-7 w-36 sm:w-44 flex items-center">
-              <Image
-                src={!isScrolled && isHome ? "/brand/wordmark-light-mode.png" : "/brand/wordmark-dark-mode.png"}
-                alt="NoiseCulture"
-                width={170}
-                height={25}
-                className="object-contain object-left transition-opacity duration-200"
-                priority
-              />
-            </div>
-
-            <span
-              className="hidden md:inline-block w-2 h-2 rounded-full bg-[#FFAD32] animate-ping ml-0.5"
-              style={{ animationDuration: "3s" }}
+            {/* Wordmark (26px tall, ~112px wide, natural aspect ratio 988x229) */}
+            <Image
+              src={
+                !isScrolled && isHome
+                  ? "/brand/all-birds-media/cropped/all-birds-media-wordmark-black.png"
+                  : "/brand/all-birds-media/cropped/all-birds-media-wordmark-offwhite.png"
+              }
+              alt="All Birds Media"
+              width={112}
+              height={26}
+              className="h-[26px] w-auto object-contain shrink-0 transition-opacity duration-200"
+              priority
             />
           </Link>
 
@@ -187,11 +187,11 @@ export function Navbar() {
             <div className="pt-8 border-t border-neutral-800 space-y-4">
               <div className="flex items-center gap-3">
                 <Image
-                  src="/brand/lockup-transparent.png"
-                  alt="NoiseCulture"
-                  width={110}
-                  height={96}
-                  className="w-20 h-auto object-contain opacity-85"
+                  src="/brand/all-birds-media/cropped/all-birds-media-lockup-dark-bg.png"
+                  alt="All Birds Media"
+                  width={160}
+                  height={98}
+                  className="w-40 h-auto object-contain"
                 />
               </div>
               <div className="text-xs font-mono text-neutral-400">

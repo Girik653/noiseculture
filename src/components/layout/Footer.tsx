@@ -33,25 +33,14 @@ export function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-12 py-16 border-b border-white/10">
           {/* Col 1: About & Info */}
           <div className="lg:col-span-2 space-y-5">
-            <Link href="/" className="inline-flex items-center gap-3 group">
-              <div className="relative w-9 h-9 rounded-lg overflow-hidden bg-white/5 border border-white/10 flex items-center justify-center transition-transform duration-200 group-hover:scale-105 shadow-md shrink-0">
-                <Image
-                  src="/brand/emblem-black-bg.png"
-                  alt="NoiseCulture Emblem"
-                  width={38}
-                  height={27}
-                  className="object-contain"
-                />
-              </div>
-              <div className="relative h-7 w-40 flex items-center">
-                <Image
-                  src="/brand/wordmark-dark-mode.png"
-                  alt="NoiseCulture"
-                  width={160}
-                  height={24}
-                  className="object-contain object-left"
-                />
-              </div>
+            <Link href="/" className="inline-block group focus:outline-none focus-visible:ring-2 focus-visible:ring-[#FFAD32] rounded-md" aria-label="All Birds Media">
+              <Image
+                src="/brand/all-birds-media/cropped/all-birds-media-lockup-dark-bg.png"
+                alt="All Birds Media"
+                width={180}
+                height={110}
+                className="w-[180px] h-auto object-contain transition-transform duration-200 group-hover:scale-[1.02]"
+              />
             </Link>
             <p className="text-neutral-400 text-sm leading-relaxed max-w-sm">
               Independent culture-driven creative marketing, communications and brand growth agency.
@@ -191,7 +180,7 @@ export function Footer() {
         {/* Bottom Bar & Legal */}
         <div className="pt-8 flex flex-col sm:flex-row items-center justify-between text-xs text-neutral-500 font-mono gap-4">
           <div>
-            © {new Date().getFullYear()} {siteConfig.name}. All rights reserved.
+            © {new Date().getFullYear()} ALL BIRDS MEDIA. All rights reserved.
           </div>
           <div className="text-[11px] text-neutral-500 text-center sm:text-left">
             Brand names and trademarks belong to their owners and do not imply endorsement.

@@ -5,9 +5,11 @@ import { servicesData } from "@/data/services";
 import { ArrowUpRight, CheckCircle2, HelpCircle, Layers, Sparkles } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "What We Do | Integrated Capabilities | NOISECULTURE",
+  title: {
+    absolute: "What We Do | Integrated Capabilities | All Birds Media",
+  },
   description:
-    "Explore NoiseCulture's 8 interconnected capabilities: Public Relations, Paid Media, Meme Marketing, Influencer Marketing, Creator Management, Brand Strategy, Branding & 360° Campaigns.",
+    "Explore All Birds Media's 8 interconnected capabilities: Public Relations, Paid Media, Meme Marketing, Influencer Marketing, Creator Management, Brand Strategy, Branding & 360° Campaigns.",
 };
 
 export default function ServicesPage() {
@@ -110,7 +112,7 @@ export default function ServicesPage() {
               What does a creative marketing &amp; culture agency do?
             </h3>
             <p className="text-sm text-neutral-300 leading-relaxed">
-              A modern culture agency like NoiseCulture synchronizes digital PR, influencer partnerships, viral meme distribution, performance paid media, and brand identity design. Instead of running disconnected ads, we integrate cultural relevance with measurable revenue growth.
+              A modern culture agency like All Birds Media synchronizes digital PR, influencer partnerships, viral meme distribution, performance paid media, and brand identity design. Instead of running disconnected ads, we integrate cultural relevance with measurable revenue growth.
             </p>
           </div>
 
@@ -125,7 +127,7 @@ export default function ServicesPage() {
 
           <div className="p-6 rounded-2xl bg-[#141414] border border-white/10">
             <h3 className="text-lg font-display font-bold text-white uppercase mb-2">
-              Can we engage NoiseCulture for a single service or only integrated campaigns?
+              Can we engage All Birds Media for a single service or only integrated campaigns?
             </h3>
             <p className="text-sm text-neutral-300 leading-relaxed">
               Both. Many clients begin with a targeted high-stakes project — such as an aggressive Tier-1 PR blitz, a meme distribution drop, or a full rebrand — and expand into a 360° retainer as business impact is proven.

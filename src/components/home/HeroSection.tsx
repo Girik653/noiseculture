@@ -39,8 +39,8 @@ export function HeroSection() {
 
       {/* Decorative Brand Background Typography (Subtle Watermark) */}
       <div className="absolute bottom-4 left-0 right-0 overflow-hidden pointer-events-none select-none opacity-[0.035] leading-none">
-        <span className="font-display font-black text-[18vw] tracking-tighter whitespace-nowrap block">
-          NOISECULTURE
+        <span className="font-display font-black text-[12vw] tracking-tighter whitespace-nowrap block">
+          ALL BIRDS MEDIA
         </span>
       </div>
 

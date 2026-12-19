@@ -25,14 +25,16 @@ export function generateMetadata({ params }: Props): Metadata {
   if (!service) return {};
 
   return {
-    title: `${service.title} Agency | NOISECULTURE`,
+    title: {
+      absolute: `${service.title} Agency | All Birds Media`,
+    },
     description: service.metaDescription,
     keywords: service.keywords,
     alternates: {
       canonical: `${siteConfig.url}/services/${service.slug}`,
     },
     openGraph: {
-      title: `${service.title} | NOISECULTURE`,
+      title: `${service.title} | All Birds Media`,
       description: service.metaDescription,
       url: `${siteConfig.url}/services/${service.slug}`,
       images: [{ url: service.image }],
@@ -138,7 +140,7 @@ export default function ServiceDetailPage({ params }: Props) {
               />
               <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent" />
               <div className="absolute bottom-5 left-5 right-5 text-xs font-mono text-white/90">
-                <span className="text-[#FFAD32] font-bold">NOISECULTURE DIRECTIVE //</span> {service.shortTitle}
+                <span className="text-[#FFAD32] font-bold">ALL BIRDS MEDIA DIRECTIVE //</span> {service.shortTitle}
               </div>
             </div>
           </div>
@@ -190,7 +192,7 @@ export default function ServiceDetailPage({ params }: Props) {
                     {item.problem}
                   </p>
                   <div className="text-xs font-mono text-[#FFAD32] uppercase tracking-wider font-semibold pt-2 border-t border-white/10">
-                    [ NOISECULTURE SOLUTION ]
+                    [ ALL BIRDS MEDIA SOLUTION ]
                   </div>
                   <p className="text-sm text-neutral-300">
                     {item.solution}

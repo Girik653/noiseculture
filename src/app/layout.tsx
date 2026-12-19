@@ -44,9 +44,9 @@ export const metadata: Metadata = {
   },
   description: siteConfig.description,
   keywords: siteConfig.meta.keywords,
-  authors: [{ name: "NoiseCulture Creative Collective" }],
-  creator: "NoiseCulture",
-  publisher: "NoiseCulture Media",
+  authors: [{ name: "All Birds Media" }],
+  creator: "All Birds Media",
+  publisher: "All Birds Media",
   formatDetection: {
     email: false,
     address: false,
@@ -55,6 +55,8 @@ export const metadata: Metadata = {
   icons: {
     icon: [
       { url: "/favicon.ico", sizes: "any" },
+      { url: "/brand/all-birds-media/all-birds-media-icon-light-32.png", type: "image/png", sizes: "32x32", media: "(prefers-color-scheme: light)" },
+      { url: "/brand/all-birds-media/all-birds-media-icon-32.png", type: "image/png", sizes: "32x32", media: "(prefers-color-scheme: dark)" },
       { url: "/favicon-32x32.png", type: "image/png", sizes: "32x32" },
       { url: "/icon.png", type: "image/png", sizes: "512x512" },
     ],
@@ -67,13 +69,13 @@ export const metadata: Metadata = {
     title: siteConfig.meta.defaultTitle,
     description: siteConfig.description,
     url: siteConfig.url,
-    siteName: siteConfig.name,
+    siteName: "ALL BIRDS MEDIA",
     images: [
       {
         url: "/og-image.jpg",
         width: 1200,
         height: 630,
-        alt: "NoiseCulture — Where Brands Become Culture",
+        alt: "ALL BIRDS MEDIA — Independent Culture-Driven Growth Agency",
       },
     ],
     locale: "en_US",

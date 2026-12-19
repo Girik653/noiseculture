@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import { motion } from "framer-motion";
 
 interface NoiseBadgeProps {
@@ -9,7 +10,7 @@ interface NoiseBadgeProps {
 }
 
 export function NoiseBadge({
-  text = "NOISE WITH INTENT • NOISECULTURE • 2026 • ",
+  text = "NOISE WITH INTENT • ALL BIRDS MEDIA • 2026 • ",
   className = "",
   dark = false,
 }: NoiseBadgeProps) {
@@ -28,7 +29,7 @@ export function NoiseBadge({
             fill="none"
           />
           <text
-            className={`text-[9.2px] uppercase font-mono font-bold tracking-[0.22em] ${
+            className={`text-[8.1px] uppercase font-mono font-bold tracking-[0.18em] ${
               dark ? "fill-white/80" : "fill-[#080808]"
             }`}
           >
@@ -39,15 +40,19 @@ export function NoiseBadge({
         </svg>
       </motion.div>
 
-      {/* Center Icon Badge */}
+      {/* Center Bird Symbol Badge (dark-bg version, unedited, 28px tall) */}
       <div
-        className={`absolute w-12 h-12 rounded-full flex items-center justify-center font-display font-black text-xs transition-transform duration-300 hover:scale-110 shadow-lg ${
-          dark
-            ? "bg-[#FFAD32] text-[#080808]"
-            : "bg-[#080808] text-[#FFAD32]"
+        className={`absolute w-12 h-12 rounded-full flex items-center justify-center transition-transform duration-300 hover:scale-110 shadow-lg bg-[#080808] ${
+          dark ? "border border-[#FFAD32]/50" : ""
         }`}
       >
-        <span className="tracking-tighter">NC*</span>
+        <Image
+          src="/brand/all-birds-media/cropped/all-birds-media-symbol-dark-bg.png"
+          alt="All Birds Media"
+          width={20}
+          height={28}
+          className="h-7 w-auto object-contain"
+        />
       </div>
     </div>
   );

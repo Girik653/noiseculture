@@ -10,24 +10,26 @@ import { FinalCtaSection } from "@/components/home/FinalCtaSection";
 import { siteConfig } from "@/data/siteConfig";
 
 export const metadata: Metadata = {
-  title: "NOISECULTURE — We Make Brands Unmissable | Culture-Driven Growth Agency",
+  title: {
+    absolute: "ALL BIRDS MEDIA — We Make Brands Unmissable | Culture-Driven Growth Agency",
+  },
   description:
-    "NoiseCulture is an independent culture-driven creative marketing and brand growth agency offering PR, paid media, meme marketing, influencer marketing, creator management, branding and 360° integrated campaigns.",
+    "All Birds Media is an independent culture-driven creative marketing and brand growth agency offering PR, paid media, meme marketing, influencer marketing, creator management, branding and 360° integrated campaigns.",
   alternates: {
     canonical: siteConfig.url,
   },
   openGraph: {
-    title: "NOISECULTURE — We Make Brands Unmissable",
+    title: "ALL BIRDS MEDIA — We Make Brands Unmissable",
     description:
       "Independent culture-driven creative marketing & brand growth agency. Noise with intent.",
     url: siteConfig.url,
-    siteName: siteConfig.name,
+    siteName: "ALL BIRDS MEDIA",
     images: [
       {
         url: "/og-image.jpg",
         width: 1200,
         height: 630,
-        alt: "NOISECULTURE — Independent Culture-Driven Growth Agency",
+        alt: "ALL BIRDS MEDIA — Independent Culture-Driven Growth Agency",
       },
     ],
     locale: "en_US",
@@ -35,7 +37,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "NOISECULTURE — Noise With Intent.",
+    title: "ALL BIRDS MEDIA — Noise With Intent.",
     description: "We bring creativity, culture, media and strategy together to make brands impossible to ignore.",
     images: ["/og-image.jpg"],
   },

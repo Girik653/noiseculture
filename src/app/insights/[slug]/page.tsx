@@ -24,7 +24,9 @@ export function generateMetadata({ params }: Props): Metadata {
   if (!article) return {};
 
   return {
-    title: `${article.title} | NOISECULTURE Insights`,
+    title: {
+      absolute: `${article.title} | All Birds Media Insights`,
+    },
     description: article.summary,
     keywords: article.keywords,
     openGraph: {

@@ -39,14 +39,16 @@ export function generateStaticParams() {
 export function generateMetadata({ params }: PageProps): Metadata {
   const campaign = campaigns.find((c) => c.id === params.slug);
   if (!campaign) {
-    return { title: "Campaign Not Found | NoiseCulture" };
+    return { title: { absolute: "Campaign Not Found | All Birds Media" } };
   }
 
   const isFeatured = campaign.group === "featured";
   const titlePrefix = isFeatured ? "Featured Work: " : "Campaign Breakdown: ";
 
   return {
-    title: `${titlePrefix}${campaign.brand} — ${campaign.title} | NoiseCulture`,
+    title: {
+      absolute: `${titlePrefix}${campaign.brand} — ${campaign.title} | All Birds Media`,
+    },
     description: campaign.summary,
     alternates: {
       canonical: `${siteConfig.url}/brands/${campaign.id}`,
@@ -254,7 +256,7 @@ export default function CampaignDossierPage({ params }: PageProps) {
           {isFeatured ? (
             <div className="p-6 rounded-2xl bg-[#141414] border border-white/10 space-y-2 text-sm font-mono text-neutral-300">
               <div>
-                <span className="font-bold text-[#FFAD32]">Noise Culture Role:</span>{" "}
+                <span className="font-bold text-[#FFAD32]">All Birds Media Role:</span>{" "}
                 <span>{roleText}</span>
               </div>
               {campaign.credits && (
@@ -266,7 +268,7 @@ export default function CampaignDossierPage({ params }: PageProps) {
             </div>
           ) : (
             <div className="p-6 rounded-2xl bg-[#141414] border border-white/10 text-sm font-mono text-neutral-400">
-              Breakdown by Noise Culture of publicly reported work.
+              Breakdown by All Birds Media of publicly reported work.
             </div>
           )}
         </section>

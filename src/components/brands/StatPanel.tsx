@@ -36,7 +36,7 @@ export function StatPanel({ stat, statLabel, className = "" }: StatPanelProps) {
         {/* Accuracy and Unaudited Note */}
         <div className="pt-4 border-t border-white/10 flex items-center gap-2 text-[11px] font-mono text-neutral-400">
           <AlertCircle className="w-3.5 h-3.5 text-[#FFAD32] shrink-0" />
-          <span>Figures are as reported by the brand, its agency or trade press, and are not audited by Noise Culture.</span>
+          <span>Figures are as reported by the brand, its agency or trade press, and are not audited by All Birds Media.</span>
         </div>
       </div>
     </div>

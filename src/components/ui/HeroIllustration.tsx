@@ -66,7 +66,7 @@ export function HeroIllustration() {
         <div className="absolute inset-0 opacity-45 mix-blend-luminosity hover:opacity-60 transition-opacity duration-700">
           <Image
             src="/images/about/collective.jpg"
-            alt="NoiseCulture Creative Roster"
+            alt="All Birds Media creative team"
             fill
             className="object-cover object-center filter grayscale contrast-125"
             priority

@@ -17,8 +17,8 @@ export function DisclaimerNote({ className = "" }: DisclaimerNoteProps) {
           Editorial &amp; Attribution Disclaimer
         </span>
         <p>
-          Featured campaigns were delivered with partner agencies; see each page for Noise Culture&apos;s role.
-          Campaign breakdowns are Noise Culture&apos;s analysis of publicly reported work.
+          Featured campaigns were delivered with partner agencies; see each page for All Birds Media&apos;s role.
+          Campaign breakdowns are All Birds Media&apos;s analysis of publicly reported work.
           Figures are as reported by the brands, their agencies or trade press. Brand names and trademarks belong to their owners and do not imply endorsement.
         </p>
       </div>

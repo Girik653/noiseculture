@@ -27,7 +27,7 @@ export default function NotFound() {
             className="inline-flex items-center gap-2 px-7 py-3.5 rounded-full bg-[#FFAD32] text-black font-mono text-xs uppercase tracking-wider font-bold hover:bg-white transition-all shadow-xl"
           >
             <ArrowLeft className="w-4 h-4" />
-            <span>Return to NoiseCulture Central</span>
+            <span>Return to All Birds Media Central</span>
           </Link>
         </div>
       </div>

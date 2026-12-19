@@ -4,9 +4,11 @@ import { ContactForm } from "@/components/forms/ContactForm";
 import { Mail, MessageCircle, MapPin, Clock, ArrowUpRight, ShieldCheck, Sparkles } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Contact & New Business Inquiries | NOISECULTURE",
+  title: {
+    absolute: "Contact & New Business Inquiries | All Birds Media",
+  },
   description:
-    "Start a conversation with NoiseCulture. Brief us on your campaign, PR requirements, meme marketing, creator management, or branding transformation.",
+    "Start a conversation with All Birds Media. Brief us on your campaign, PR requirements, meme marketing, creator management, or branding transformation.",
 };
 
 export default function ContactPage() {

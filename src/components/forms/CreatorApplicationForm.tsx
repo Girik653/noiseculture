@@ -416,7 +416,7 @@ export function CreatorApplicationForm() {
             className="mt-1 rounded border-neutral-700 text-[#FFAD32] focus:ring-[#FFAD32] bg-black/80 accent-[#FFAD32] shrink-0"
           />
           <span className="text-xs text-neutral-400 leading-relaxed group-hover:text-neutral-300 transition-colors">
-            I agree that Noise Culture may store and use these details to review my application and contact me. Read our{" "}
+            I agree that All Birds Media may store and use these details to review my application and contact me. Read our{" "}
             <Link href="/privacy" className="text-[#FFAD32] underline hover:text-white transition-colors">
               Privacy Policy
             </Link>

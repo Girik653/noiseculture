@@ -32,7 +32,7 @@ export const articlesData: Article[] = [
     readTime: "7 min read",
     author: {
       name: "Aarav Mehta",
-      role: "Head of Culture & Strategy at NoiseCulture",
+      role: "Head of Culture & Strategy at All Birds Media",
       avatar: "/images/insights/author-aarav.jpg",
     },
     featuredImage: "/images/insights/meme-marketing-hero.jpg",
@@ -66,7 +66,7 @@ export const articlesData: Article[] = [
         heading: "3. Building the Rapid Culture Room: From Concept to Publish in Hours",
         body: [
           "The greatest killer of meme marketing is corporate hierarchy. In traditional enterprise marketing departments, an idea must pass through a junior copywriter, senior manager, brand director, legal counsel, and external agency partner. By the time a meme is approved 11 days later, the cultural moment has evaporated and the brand looks painfully out of touch.",
-          "To win at internet culture marketing, brands must institute a Rapid Culture Room with pre-cleared creative boundaries. At NoiseCulture, our clients operate with clear 'traffic light' protocols: predefined topics that are greenlit for rapid humor, and strict redlines for topics to avoid.",
+          "To win at internet culture marketing, brands must institute a Rapid Culture Room with pre-cleared creative boundaries. At All Birds Media, our clients operate with clear 'traffic light' protocols: predefined topics that are greenlit for rapid humor, and strict redlines for topics to avoid.",
           "When a cultural moment breaks, our agile squad designs, vets, and publishes native meme assets within 2 to 6 hours. That speed difference is the dividing line between being celebrated as an internet icon or ridiculed as a cringe corporate tryhard.",
         ],
       },
@@ -90,7 +90,7 @@ export const articlesData: Article[] = [
     readTime: "6 min read",
     author: {
       name: "Sanya Kapoor",
-      role: "Managing Director of Growth at NoiseCulture",
+      role: "Managing Director of Growth at All Birds Media",
       avatar: "/images/insights/author-sanya.jpg",
     },
     featuredImage: "/images/insights/siloed-growth-hero.jpg",
@@ -116,7 +116,7 @@ export const articlesData: Article[] = [
         heading: "2. The Power of Synchronized Omnichannel Launches",
         body: [
           "Human attention responds to sudden, widespread cultural signals. When a consumer hears a founder interviewed on their favorite podcast in the morning, sees an organic meme on their commute, notices a billboard at lunch, and receives an editorial press recommendation in the evening, something powerful happens psychologically: the brand feels inevitable.",
-          "This feeling of ubiquity cannot be achieved when departments work on independent quarterly schedules. At NoiseCulture, we orchestrate Day Zero synchronized launches where PR pitches, creator content blitzes, street activations, and paid retargeting engines go live in unison.",
+          "This feeling of ubiquity cannot be achieved when departments work on independent quarterly schedules. At All Birds Media, we orchestrate Day Zero synchronized launches where PR pitches, creator content blitzes, street activations, and paid retargeting engines go live in unison.",
           "The earned buzz creates massive organic brand search volume, which our performance media funnels immediately harvest at high conversion rates and low customer acquisition costs.",
         ],
       },
@@ -148,7 +148,7 @@ export const articlesData: Article[] = [
     readTime: "5 min read",
     author: {
       name: "Rohan Varma",
-      role: "Director of Creator Partnerships at NoiseCulture",
+      role: "Director of Creator Partnerships at All Birds Media",
       avatar: "/images/insights/author-rohan.jpg",
     },
     featuredImage: "/images/insights/creator-partnerships-hero.jpg",
@@ -172,7 +172,7 @@ export const articlesData: Article[] = [
       {
         heading: "2. The Non-Boring Brief Framework",
         body: [
-          "At NoiseCulture, we pioneered the 'Non-Boring Brief.' Instead of giving creators a rigid script, we provide three essential ingredients: the core consumer problem our product solves, our key differentiator, and a creative challenge or prompt.",
+          "At All Birds Media, we pioneered the 'Non-Boring Brief.' Instead of giving creators a rigid script, we provide three essential ingredients: the core consumer problem our product solves, our key differentiator, and a creative challenge or prompt.",
           "We then ask the creator: 'How would you explain this to your smartest, most skeptical friend?' The creator handles the storytelling, humor, lighting, and pacing in their natural signature style.",
           "The resulting content looks, sounds, and feels like native entertainment. It captures attention because it is genuine, entertaining, and respectful of the audience's time.",
         ],
@@ -205,7 +205,7 @@ export const articlesData: Article[] = [
     readTime: "8 min read",
     author: {
       name: "Devina Sen",
-      role: "Technical SEO & AEO Architect at NoiseCulture",
+      role: "Technical SEO & AEO Architect at All Birds Media",
       avatar: "/images/insights/author-devina.jpg",
     },
     featuredImage: "/images/insights/aeo-geo-hero.jpg",
@@ -244,7 +244,7 @@ export const articlesData: Article[] = [
       },
     ],
     metaDescription:
-      "Master AEO & GEO with NoiseCulture's comprehensive guide. Learn how to optimize your brand for AI search engines, Google AI Overviews, Perplexity, and conversational search.",
+      "Master AEO & GEO with All Birds Media's comprehensive guide. Learn how to optimize your brand for AI search engines, Google AI Overviews, Perplexity, and conversational search.",
     keywords: [
       "Answer Engine Optimization",
       "Generative Engine Optimization",

@@ -49,19 +49,19 @@ export interface SiteConfig {
 }
 
 export const siteConfig: SiteConfig = {
-  name: "NOISECULTURE",
-  legalName: "NoiseCulture Media & Creative Studio",
+  name: "All Birds Media",
+  legalName: "All Birds Media",
   descriptor: "INDEPENDENT CULTURE-DRIVEN GROWTH AGENCY",
   tagline: "NOISE WITH INTENT.",
   subtagline: "WE MAKE BRANDS UNMISSABLE.",
   description:
-    "NoiseCulture is an independent culture-driven creative marketing and brand growth agency offering public relations, paid media, meme marketing, influencer marketing, creator management, branding and integrated campaigns.",
+    "All Birds Media is an independent culture-driven creative marketing and brand growth agency offering public relations, paid media, meme marketing, influencer marketing, creator management, branding and integrated campaigns.",
   url: "https://noiseculture.in",
   contact: {
     email: "connect@noiseculture.in",
     phone: "+919352569163",
     phoneDisplay: "+91 93525 69163",
-    whatsapp: "https://wa.me/919352569163?text=Hi%20NoiseCulture,%20we%20want%20to%20make%20some%20noise",
+    whatsapp: "https://wa.me/919352569163?text=Hi%20All%20Birds%20Media,%20we%20want%20to%20make%20some%20noise",
     address: {
       streetAddress: "Creative Hub, Cyber City, BKC & C-Scheme",
       city: "New Delhi, Mumbai & Jaipur",
@@ -112,8 +112,8 @@ export const siteConfig: SiteConfig = {
     { title: "Integrated Campaigns", slug: "integrated-campaigns", number: "08" },
   ],
   meta: {
-    titleTemplate: "%s | NOISECULTURE — Independent Culture-Driven Growth Agency",
-    defaultTitle: "NOISECULTURE — We Make Brands Unmissable | Independent Culture Agency",
+    titleTemplate: "%s | All Birds Media",
+    defaultTitle: "ALL BIRDS MEDIA — We Make Brands Unmissable | Culture-Driven Growth Agency",
     keywords: [
       "creative marketing agency",
       "culture-driven growth agency",
@@ -125,7 +125,7 @@ export const siteConfig: SiteConfig = {
       "performance marketing",
       "integrated marketing agency",
       "branding agency",
-      "NoiseCulture",
+      "All Birds Media",
       "Noise with Intent",
     ],
   },
