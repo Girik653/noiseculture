@@ -6,7 +6,9 @@ import { NoiseBadge } from "@/components/ui/NoiseBadge";
 import { ArrowUpRight, CheckCircle2, Flame, ShieldAlert, Sparkles, Target, Zap } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "About Us | NOISECULTURE — Independent Culture-Driven Growth Agency",
+  title: {
+    absolute: "About Us | All Birds Media",
+  },
   description:
     "We are an independent creative agency built at the collision of culture, media, PR, and internet humor. Learn about our beliefs, creative philosophy, and approach.",
 };
@@ -40,7 +42,7 @@ export default function AboutPage() {
       {/* Hero Header */}
       <section className="max-w-7xl mx-auto px-5 sm:px-8 pb-20 border-b border-white/10">
         <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/5 border border-white/10 text-xs font-mono uppercase tracking-widest text-[#FFAD32] mb-6">
-          <span>THE NOISECULTURE CREED</span>
+          <span>THE ALL BIRDS MEDIA CREED</span>
         </div>
 
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-end">
@@ -63,7 +65,7 @@ export default function AboutPage() {
         <div className="relative aspect-[16/9] sm:aspect-[21/9] rounded-3xl overflow-hidden border border-white/15 bg-[#141414]">
           <Image
             src="/images/about/collective.jpg"
-            alt="NoiseCulture Creative Room"
+            alt="All Birds Media Creative Room"
             fill
             className="object-cover contrast-110 filter grayscale hover:grayscale-0 transition-all duration-700"
             priority

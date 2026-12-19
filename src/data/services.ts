@@ -38,7 +38,7 @@ export const servicesData: ServiceDetail[] = [
     tagline: "Reputation is built on truth, amplified by narrative, and defended in public.",
     h1: "Strategic Public Relations & Brand Communications Agency",
     definition:
-      "Public Relations (PR) at NoiseCulture is the strategic engineering of brand perception, media narratives, and cultural credibility across top-tier press, digital newsrooms, trade journals, and influential internet communities.",
+      "Public Relations (PR) at All Birds Media is the strategic engineering of brand perception, media narratives, and cultural credibility across top-tier press, digital newsrooms, trade journals, and influential internet communities.",
     overview:
       "Modern PR is no longer about sending boilerplate press releases into journalists' spam folders. We build compelling editorial angles that newsrooms actually want to cover, orchestrate viral digital PR blitzes, and protect institutional trust when high-stakes moments occur.",
     capabilities: [
@@ -84,7 +84,7 @@ export const servicesData: ServiceDetail[] = [
     ],
     faqs: [
       {
-        question: "How does NoiseCulture measure PR success?",
+        question: "How does All Birds Media measure PR success?",
         answer: "We reject vanity impressions. We evaluate earned placements, domain authority uplift, narrative alignment, referral traffic, and inbound investor/partner pipeline generated.",
       },
       {
@@ -92,7 +92,7 @@ export const servicesData: ServiceDetail[] = [
         answer: "Reactive commentary and digital news hooks routinely land within 14–21 days; comprehensive feature profiles and tier-1 magazine spreads typically unfold over 6–8 weeks.",
       },
     ],
-    metaDescription: "NoiseCulture drives high-impact PR, digital PR, media relations, and brand reputation campaigns that turn corporate news into cultural conversations.",
+    metaDescription: "All Birds Media drives high-impact PR, digital PR, media relations, and brand reputation campaigns that turn corporate news into cultural conversations.",
     keywords: ["public relations agency", "PR agency", "digital PR", "media relations", "crisis communications", "brand reputation"],
     image: "/images/services/public-relations.jpg",
   },
@@ -104,7 +104,7 @@ export const servicesData: ServiceDetail[] = [
     tagline: "Algorithms reward creative empathy. We engineer paid ads people don't skip.",
     h1: "High-Performance Paid Media & Media Buying Agency",
     definition:
-      "Paid Media at NoiseCulture is the convergence of culture-led creative production and rigorous algorithmic media buying across Meta, Google, YouTube, and programmatic networks to drive scalable customer acquisition at profitable unit economics.",
+      "Paid Media at All Birds Media is the convergence of culture-led creative production and rigorous algorithmic media buying across Meta, Google, YouTube, and programmatic networks to drive scalable customer acquisition at profitable unit economics.",
     overview:
       "The era of boring static direct-response ads is dead. Algorithmic ad platforms now favor native, culturally resonant content. We engineer thumb-stopping video ads, meme-native paid assets, and granular retargeting architectures that turn cold scrollers into loyal buyers.",
     capabilities: [
@@ -158,7 +158,7 @@ export const servicesData: ServiceDetail[] = [
         answer: "Both. We believe separating creative from media buying is why most campaigns fail. Our team writes, shoots, edits, and optimizes all creative assets in-house.",
       },
     ],
-    metaDescription: "NoiseCulture scales revenue with performance paid media, Meta ads, Google ads, and culture-first creative that beats rising acquisition costs.",
+    metaDescription: "All Birds Media scales revenue with performance paid media, Meta ads, Google ads, and culture-first creative that beats rising acquisition costs.",
     keywords: ["paid media agency", "performance marketing", "Meta advertising", "Google ads agency", "media buying", "performance creative"],
     image: "/images/services/paid-media.jpg",
   },
@@ -170,7 +170,7 @@ export const servicesData: ServiceDetail[] = [
     tagline: "Culture moves at the speed of internet humor. We make your brand fluent in it.",
     h1: "Internet Culture & Viral Meme Marketing Agency",
     definition:
-      "Meme Marketing at NoiseCulture is the craft of embedding brands seamlessly into internet discourse, humor formats, and trending social phenomena without inducing corporate cringe.",
+      "Meme Marketing at All Birds Media is the craft of embedding brands seamlessly into internet discourse, humor formats, and trending social phenomena without inducing corporate cringe.",
     overview:
       "Attention cannot be bought; it must be earned through cultural fluency. We operate a direct distribution network across thousands of top-tier meme pages, pop culture channels, and internet communities, deploying witty narrative campaigns that spread organically and drive unprecedented organic virality.",
     capabilities: [
@@ -224,7 +224,7 @@ export const servicesData: ServiceDetail[] = [
         answer: "By creating massive top-of-funnel recall, brand favorability, direct website surges, and slashing customer acquisition costs when paired with retargeting.",
       },
     ],
-    metaDescription: "NoiseCulture is a leading meme marketing agency. We design internet-native viral campaigns, meme syndication, and cultural moments that captivate Gen Z and Millennials.",
+    metaDescription: "All Birds Media is a leading meme marketing agency. We design internet-native viral campaigns, meme syndication, and cultural moments that captivate Gen Z and Millennials.",
     keywords: ["meme marketing agency", "viral marketing", "internet culture campaigns", "meme advertising", "social media memes", "culture marketing"],
     image: "/images/services/meme-marketing.jpg",
   },
@@ -236,7 +236,7 @@ export const servicesData: ServiceDetail[] = [
     tagline: "Authenticity cannot be faked. We connect you with voices that genuinely move culture.",
     h1: "Data-Driven Influencer Marketing & Creator Partnerships Agency",
     definition:
-      "Influencer Marketing at NoiseCulture is the data-validated casting, creative orchestration, and commercial management of collaborations between leading brands and digital content creators across YouTube, Instagram, X, and LinkedIn.",
+      "Influencer Marketing at All Birds Media is the data-validated casting, creative orchestration, and commercial management of collaborations between leading brands and digital content creators across YouTube, Instagram, X, and LinkedIn.",
     overview:
       "Most influencer campaigns fail because brands treat creators like human billboards with rigid corporate scripts. We champion creator-led storytelling, pairing deep audience analytics with creative freedom that yields authentic advocacy, fan trust, and measurable conversion.",
     capabilities: [
@@ -290,7 +290,7 @@ export const servicesData: ServiceDetail[] = [
         answer: "Yes. From niche micro-creators with hyper-engaged communities to A-list cultural icons, we handle sourcing, negotiation, and production end-to-end.",
       },
     ],
-    metaDescription: "NoiseCulture designs high-converting influencer marketing campaigns and creator partnerships that drive authentic brand love, engagement, and sales.",
+    metaDescription: "All Birds Media designs high-converting influencer marketing campaigns and creator partnerships that drive authentic brand love, engagement, and sales.",
     keywords: ["influencer marketing agency", "creator partnerships", "influencer campaigns", "talent collaborations", "influencer discovery", "creator licensing"],
     image: "/images/services/influencer-marketing.jpg",
   },
@@ -302,7 +302,7 @@ export const servicesData: ServiceDetail[] = [
     tagline: "From content creators to enduring cultural enterprises. We manage the business of you.",
     h1: "Full-Service Creator Representation & Talent Management Agency",
     definition:
-      "Creator Management at NoiseCulture is the 360-degree commercial representation, career strategy, and business acceleration of exceptional digital talent, video creators, writers, and cultural personalities.",
+      "Creator Management at All Birds Media is the 360-degree commercial representation, career strategy, and business acceleration of exceptional digital talent, video creators, writers, and cultural personalities.",
     overview:
       "Creators are the media companies of tomorrow. We act as your strategic co-pilot: negotiating lucrative brand partnerships, building proprietary consumer products, handling legal and accounting complexities, and developing diversified monetization engines beyond platform ad revenue.",
     capabilities: [
@@ -348,7 +348,7 @@ export const servicesData: ServiceDetail[] = [
     ],
     faqs: [
       {
-        question: "How can creators join the NoiseCulture roster?",
+        question: "How can creators join the All Birds Media roster?",
         answer: "We maintain a curated roster of high-impact creators. You can submit your portfolio and metrics through our /for-creators page for review.",
       },
       {
@@ -356,7 +356,7 @@ export const servicesData: ServiceDetail[] = [
         answer: "We operate on a transparent commission model based on commercial deals we secure and manage, aligning our incentives directly with your financial growth.",
       },
     ],
-    metaDescription: "NoiseCulture represents elite digital creators, managing brand partnerships, career strategy, legal negotiations, and multi-million dollar business ventures.",
+    metaDescription: "All Birds Media represents elite digital creators, managing brand partnerships, career strategy, legal negotiations, and multi-million dollar business ventures.",
     keywords: ["creator management agency", "talent management", "influencer representation", "creator economy", "brand partnerships", "creator monetization"],
     image: "/images/services/creator-management.jpg",
   },
@@ -368,7 +368,7 @@ export const servicesData: ServiceDetail[] = [
     tagline: "A brand is not what you tell people it is. It is what people tell each other it is.",
     h1: "Modern Brand Strategy & Digital Brand Management Agency",
     definition:
-      "Brand Management at NoiseCulture is the continuous strategic stewardship of brand equity, positioning, community discourse, and social media presence across all customer touchpoints.",
+      "Brand Management at All Birds Media is the continuous strategic stewardship of brand equity, positioning, community discourse, and social media presence across all customer touchpoints.",
     overview:
       "Great brands are living, breathing entities that participate in modern culture daily. We oversee social channels, customer touchpoints, and brand storytelling to ensure your company stays sharp, relevant, and consistently chosen over competitors.",
     capabilities: [
@@ -422,7 +422,7 @@ export const servicesData: ServiceDetail[] = [
         answer: "Yes. Our team handles proactive commenting, witty reply banter, customer sentiment resolution, and direct message triaging.",
       },
     ],
-    metaDescription: "NoiseCulture provides end-to-end brand management, brand strategy, social media leadership, and community building that builds enduring market authority.",
+    metaDescription: "All Birds Media provides end-to-end brand management, brand strategy, social media leadership, and community building that builds enduring market authority.",
     keywords: ["brand management agency", "brand strategy", "social media management", "brand positioning", "digital brand building", "community management"],
     image: "/images/services/brand-management.jpg",
   },
@@ -434,7 +434,7 @@ export const servicesData: ServiceDetail[] = [
     tagline: "Design is thinking made visual. We build visual identities that command attention.",
     h1: "Visual Identity, Graphic Design & Creative Direction Studio",
     definition:
-      "Branding & Creative at NoiseCulture is the art direction, visual identity development, and graphic design architecture that shapes how a company looks, feels, and moves across the physical and digital world.",
+      "Branding & Creative at All Birds Media is the art direction, visual identity development, and graphic design architecture that shapes how a company looks, feels, and moves across the physical and digital world.",
     overview:
       "We design bold visual systems that reject generic corporate minimalism. From custom typography and rebellious packaging to motion design and campaign artwork, we create visual languages that define categories and stick in people's minds.",
     capabilities: [
@@ -488,7 +488,7 @@ export const servicesData: ServiceDetail[] = [
         answer: "Yes. Every brand identity is delivered with a pristine, fully documented Figma library including responsive components, typography tokens, and usage examples.",
       },
     ],
-    metaDescription: "NoiseCulture is an award-winning branding and creative studio. We design visual identities, typography, campaign concepts, and design systems for ambitious brands.",
+    metaDescription: "All Birds Media is an award-winning branding and creative studio. We design visual identities, typography, campaign concepts, and design systems for ambitious brands.",
     keywords: ["branding agency", "brand identity design", "creative direction", "graphic design studio", "visual identity", "packaging design"],
     image: "/images/services/branding.jpg",
   },
@@ -500,7 +500,7 @@ export const servicesData: ServiceDetail[] = [
     tagline: "When every channel sings the same song in harmony, the world can't help but listen.",
     h1: "360° Integrated Campaigns & Brand Launch Agency",
     definition:
-      "Integrated Campaigns at NoiseCulture are multi-channel creative blitzes where PR, meme distribution, influencer activations, paid media, and brand storytelling unite around a singular creative concept to produce an undeniable cultural tsunami.",
+      "Integrated Campaigns at All Birds Media are multi-channel creative blitzes where PR, meme distribution, influencer activations, paid media, and brand storytelling unite around a singular creative concept to produce an undeniable cultural tsunami.",
     overview:
       "Siloed agencies build fragmented campaigns that bleed budget and confuse consumers. We operate as your single creative orchestrator, synchronizing product launches, cultural takeovers, and brand pivots across all media simultaneously for maximum compound leverage.",
     capabilities: [
@@ -554,7 +554,7 @@ export const servicesData: ServiceDetail[] = [
         answer: "We recommend 6–8 weeks for standard launches, and 10–12 weeks for complex multi-market campaigns involving physical stunts or celebrity talent.",
       },
     ],
-    metaDescription: "NoiseCulture orchestrates 360° integrated campaigns, product launches, and brand collaborations that synchronize PR, creators, memes, and paid media.",
+    metaDescription: "All Birds Media orchestrates 360° integrated campaigns, product launches, and brand collaborations that synchronize PR, creators, memes, and paid media.",
     keywords: ["integrated marketing agency", "360 campaigns", "product launch agency", "digital campaigns", "brand collaborations", "experiential marketing"],
     image: "/images/services/integrated-campaigns.jpg",
   },

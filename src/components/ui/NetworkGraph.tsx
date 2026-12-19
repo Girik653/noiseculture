@@ -135,7 +135,7 @@ export function NetworkGraph() {
           })}
         </svg>
 
-        {/* Center Hub: NOISECULTURE Core */}
+        {/* Center Hub: ALL BIRDS MEDIA Core */}
         <motion.div
           animate={{ scale: [1, 1.03, 1] }}
           transition={{ repeat: Infinity, duration: 4, ease: "easeInOut" }}
@@ -144,9 +144,9 @@ export function NetworkGraph() {
           <div className="text-[9px] sm:text-[10px] font-mono tracking-widest text-[#FFAD32] font-semibold">
             NERVE CENTER
           </div>
-          <div className="font-display font-black text-sm sm:text-base text-white tracking-tight uppercase leading-none mt-1">
-            NOISE<br />
-            <span className="text-[#FFAD32]">CULTURE</span>
+          <div className="font-display font-black text-xs sm:text-sm text-white tracking-tight uppercase leading-none mt-1">
+            ALL BIRDS<br />
+            <span className="text-[#FFAD32]">MEDIA</span>
           </div>
           <div className="text-[9px] font-mono text-neutral-400 mt-1">
             ECOSYSTEM

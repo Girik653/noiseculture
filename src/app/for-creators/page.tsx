@@ -1,6 +1,7 @@
 import { Metadata } from "next";
 import Link from "next/link";
 import creatorsData from "@/data/creators.json";
+import { siteConfig } from "@/data/siteConfig";
 import { CreatorApplicationForm } from "@/components/forms/CreatorApplicationForm";
 import {
   ArrowDown,
@@ -25,19 +26,21 @@ import {
 } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: creatorsData.metaTitle,
+  title: {
+    absolute: creatorsData.metaTitle,
+  },
   description: creatorsData.metaDescription,
   openGraph: {
     title: creatorsData.metaTitle,
     description: creatorsData.metaDescription,
-    url: "https://noiseculture.in/for-creators",
-    siteName: "NoiseCulture",
+    url: `${siteConfig.url}/for-creators`,
+    siteName: "ALL BIRDS MEDIA",
     images: [
       {
         url: "/og-image.jpg",
         width: 1200,
         height: 630,
-        alt: "NoiseCulture — For Creators",
+        alt: "All Birds Media — For Creators",
       },
     ],
     locale: "en_US",

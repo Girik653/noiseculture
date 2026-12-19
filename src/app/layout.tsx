@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import { Space_Grotesk, Inter, DM_Mono } from "next/font/google";
+import localFont from "next/font/local";
 import "./globals.css";
 import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
@@ -8,24 +8,26 @@ import { SmoothScrollProvider } from "@/components/providers/SmoothScrollProvide
 import { siteConfig } from "@/data/siteConfig";
 import { generateOrganizationSchema, generateWebSiteSchema } from "@/lib/seo";
 
-const displayFont = Space_Grotesk({
-  subsets: ["latin"],
+const displayFont = localFont({
+  src: "../fonts/space-grotesk-400-700.woff2",
   variable: "--font-display",
-  weight: ["400", "500", "600", "700"],
+  weight: "400 700",
   display: "swap",
 });
 
-const sansFont = Inter({
-  subsets: ["latin"],
+const sansFont = localFont({
+  src: "../fonts/inter-300-700.woff2",
   variable: "--font-sans",
-  weight: ["300", "400", "500", "600", "700"],
+  weight: "300 700",
   display: "swap",
 });
 
-const monoFont = DM_Mono({
-  subsets: ["latin"],
+const monoFont = localFont({
+  src: [
+    { path: "../fonts/dm-mono-400.woff2", weight: "400", style: "normal" },
+    { path: "../fonts/dm-mono-500.woff2", weight: "500", style: "normal" },
+  ],
   variable: "--font-mono",
-  weight: ["400", "500"],
   display: "swap",
 });
 
@@ -44,9 +46,9 @@ export const metadata: Metadata = {
   },
   description: siteConfig.description,
   keywords: siteConfig.meta.keywords,
-  authors: [{ name: "NoiseCulture Creative Collective" }],
-  creator: "NoiseCulture",
-  publisher: "NoiseCulture Media",
+  authors: [{ name: "All Birds Media" }],
+  creator: "All Birds Media",
+  publisher: "All Birds Media",
   formatDetection: {
     email: false,
     address: false,
@@ -55,6 +57,8 @@ export const metadata: Metadata = {
   icons: {
     icon: [
       { url: "/favicon.ico", sizes: "any" },
+      { url: "/brand/all-birds-media/all-birds-media-icon-light-32.png", type: "image/png", sizes: "32x32", media: "(prefers-color-scheme: light)" },
+      { url: "/brand/all-birds-media/all-birds-media-icon-32.png", type: "image/png", sizes: "32x32", media: "(prefers-color-scheme: dark)" },
       { url: "/favicon-32x32.png", type: "image/png", sizes: "32x32" },
       { url: "/icon.png", type: "image/png", sizes: "512x512" },
     ],
@@ -67,13 +71,13 @@ export const metadata: Metadata = {
     title: siteConfig.meta.defaultTitle,
     description: siteConfig.description,
     url: siteConfig.url,
-    siteName: siteConfig.name,
+    siteName: "ALL BIRDS MEDIA",
     images: [
       {
         url: "/og-image.jpg",
         width: 1200,
         height: 630,
-        alt: "NoiseCulture — Where Brands Become Culture",
+        alt: "ALL BIRDS MEDIA — Independent Culture-Driven Growth Agency",
       },
     ],
     locale: "en_US",

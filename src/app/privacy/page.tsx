@@ -3,8 +3,10 @@ import Link from "next/link";
 import { siteConfig } from "@/data/siteConfig";
 
 export const metadata: Metadata = {
-  title: "Privacy Policy | NOISECULTURE",
-  description: "NoiseCulture privacy policy and data governance practices.",
+  title: {
+    absolute: "Privacy Policy | All Birds Media",
+  },
+  description: "All Birds Media privacy policy and data governance practices.",
 };
 
 export default function PrivacyPage() {
@@ -15,12 +17,12 @@ export default function PrivacyPage() {
           PRIVACY POLICY.
         </h1>
         <p className="text-xs font-mono text-neutral-400">
-          Last Updated: March 2026 • NoiseCulture Media &amp; Creative Studio
+          Last Updated: December 2026 • All Birds Media
         </p>
 
         <div className="prose prose-invert max-w-none text-neutral-300 font-sans leading-relaxed space-y-6 text-sm sm:text-base">
           <p>
-            NoiseCulture (&ldquo;we&rdquo;, &ldquo;us&rdquo;, or &ldquo;our&rdquo;) operates {siteConfig.url}. This document outlines our transparent protocols regarding the collection, use, and disclosure of personal data when you interact with our website or submit project briefs.
+            All Birds Media (&ldquo;we&rdquo;, &ldquo;us&rdquo;, or &ldquo;our&rdquo;) operates {siteConfig.url}. This document outlines our transparent protocols regarding the collection, use, and disclosure of personal data when you interact with our website or submit project briefs.
           </p>
 
           <h2 className="text-xl font-display font-bold uppercase text-white pt-4">
@@ -37,7 +39,7 @@ export default function PrivacyPage() {
             When you apply through our creator application form at {siteConfig.url}/for-creators, we collect your full name, email address, WhatsApp contact number, city, content language(s), primary platform, social handle or channel URL, content niche, combined audience tier, collaboration preferences (such as brand deals, channel growth, production support, creator trips, brand building, or supporting cast), and optional 12-month goals.
           </p>
           <p>
-            This information is used strictly by Noise Culture to evaluate your content, determine fit with upcoming brand collaborations, and contact you directly regarding prospective representation or partnership opportunities. We do not sell, rent, or publicly disclose your contact details or application data.
+            This information is used strictly by All Birds Media to evaluate your content, determine fit with upcoming brand collaborations, and contact you directly regarding prospective representation or partnership opportunities. We do not sell, rent, or publicly disclose your contact details or application data.
           </p>
 
           <h2 className="text-xl font-display font-bold uppercase text-white pt-4">

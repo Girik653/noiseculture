@@ -5,7 +5,9 @@ import { articlesData } from "@/data/insights";
 import { ArrowUpRight, BookOpen, Clock, Sparkles } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Culture Insights & Field Notes | NOISECULTURE",
+  title: {
+    absolute: "Culture Insights & Field Notes | All Birds Media",
+  },
   description:
     "Original essays and strategic playbooks on meme marketing, creator economy monetization, AEO/GEO search architecture, and the future of attention.",
 };

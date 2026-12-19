@@ -8,17 +8,19 @@ import Link from "next/link";
 import { ArrowUpRight, Sparkles } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "The Work Behind the Noise — Brands & Campaign Breakdowns | NoiseCulture",
+  title: {
+    absolute: "The Work Behind the Noise — Brands & Campaign Breakdowns | All Birds Media",
+  },
   description:
     "Campaigns we contributed to through partners, and the viral culture campaigns India is talking about, thoroughly analysed.",
   alternates: {
     canonical: `${siteConfig.url}/brands`,
   },
   openGraph: {
-    title: "The Work Behind the Noise — NoiseCulture Brands Section",
+    title: "The Work Behind the Noise — All Birds Media Brands Section",
     description: "Campaigns we contributed to, and the campaigns India is talking about, broken down.",
     url: `${siteConfig.url}/brands`,
-    siteName: siteConfig.name,
+    siteName: "ALL BIRDS MEDIA",
     type: "website",
   },
 };
@@ -28,7 +30,7 @@ const campaignsData = campaignsDataRaw as CampaignData[];
 export default function BrandsIndexPage() {
   return (
     <main className="min-h-screen bg-[#080808] text-white">
-      {/* 1. Hero on Deep Black with Signature NoiseCulture Lighting */}
+      {/* 1. Hero on Deep Black with Signature All Birds Media Lighting */}
       <section className="relative bg-[#080808] text-white pt-36 pb-20 sm:pt-44 sm:pb-28 overflow-hidden border-b border-white/10">
         {/* Ambient Radial Accent Glows */}
         <div className="absolute top-1/4 left-1/2 -translate-x-1/2 w-[700px] h-[700px] bg-[#FFAD32]/10 rounded-full blur-[160px] pointer-events-none" />
@@ -37,7 +39,7 @@ export default function BrandsIndexPage() {
         <div className="max-w-7xl mx-auto px-5 sm:px-8 relative z-10 space-y-6">
           <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/5 border border-white/10 text-xs font-mono uppercase tracking-widest text-[#FFAD32]">
             <Sparkles className="w-3.5 h-3.5" />
-            <span>NOISECULTURE CAMPAIGN ARCHIVE &amp; BREAKDOWNS</span>
+            <span>ALL BIRDS MEDIA CAMPAIGN ARCHIVE &amp; BREAKDOWNS</span>
           </div>
 
           <h1 className="text-4xl sm:text-6xl md:text-8xl font-extrabold uppercase tracking-tight text-white font-display leading-[0.92] max-w-4xl">

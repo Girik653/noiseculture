@@ -2,8 +2,10 @@ import { Metadata } from "next";
 import { siteConfig } from "@/data/siteConfig";
 
 export const metadata: Metadata = {
-  title: "Terms of Engagement | NOISECULTURE",
-  description: "NoiseCulture client engagement terms and creative intellectual property standards.",
+  title: {
+    absolute: "Terms of Engagement | All Birds Media",
+  },
+  description: "All Birds Media client engagement terms and creative intellectual property standards.",
 };
 
 export default function TermsPage() {
@@ -14,12 +16,12 @@ export default function TermsPage() {
           TERMS OF ENGAGEMENT.
         </h1>
         <p className="text-xs font-mono text-neutral-400">
-          Last Updated: March 2026 • NoiseCulture Creative Operations
+          Last Updated: December 2026 • All Birds Media
         </p>
 
         <div className="prose prose-invert max-w-none text-neutral-300 font-sans leading-relaxed space-y-6 text-sm sm:text-base">
           <p>
-            By accessing {siteConfig.url} or entering into an agency client engagement with NoiseCulture, you agree to these Terms of Engagement.
+            By accessing {siteConfig.url} or entering into an agency client engagement with All Birds Media, you agree to these Terms of Engagement.
           </p>
 
           <h2 className="text-xl font-display font-bold uppercase text-white pt-4">
@@ -33,7 +35,7 @@ export default function TermsPage() {
             2. Brand Safety &amp; Non-Infringement
           </h2>
           <p>
-            NoiseCulture maintains rigorous brand safety and intellectual property verification protocols across all meme syndication, influencer activations, and PR pitches.
+            All Birds Media maintains rigorous brand safety and intellectual property verification protocols across all meme syndication, influencer activations, and PR pitches.
           </p>
 
           <h2 className="text-xl font-display font-bold uppercase text-white pt-4">

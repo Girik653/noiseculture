@@ -55,7 +55,7 @@ export const caseStudiesData: CaseStudy[] = [
       "Reactive Social Commentary Engine",
     ],
     summary:
-      "When HyperThread launched their recycled hemp collection, they refused to run another preachy greenwashing ad. Instead, NoiseCulture engineered an audacious campaign satirizing fast fashion micro-trends, sparking a viral meme movement across Instagram and social channels.",
+      "When HyperThread launched their recycled hemp collection, they refused to run another preachy greenwashing ad. Instead, All Birds Media engineered an audacious campaign satirizing fast fashion micro-trends, sparking a viral meme movement across Instagram and social channels.",
     challenge:
       "The sustainable fashion market was saturated with solemn, guilt-inducing environmental messaging that Gen Z scrollers routinely ignored. HyperThread needed to achieve massive brand awareness without coming across as sanctimonious or out of touch.",
     audienceInsight:
@@ -94,7 +94,7 @@ export const caseStudiesData: CaseStudy[] = [
     ],
     testimonial: {
       quote:
-        "NoiseCulture didn't just give us a marketing campaign. They gave our brand a voice that Gen Z actually respects. They understand internet irony better than any agency on earth.",
+        "All Birds Media didn't just give us a marketing campaign. They gave our brand a voice that Gen Z actually respects. They understand internet irony better than any agency on earth.",
       author: "Vikram Malhotra",
       role: "Founder & Creative Director, HyperThread",
     },
@@ -123,7 +123,7 @@ export const caseStudiesData: CaseStudy[] = [
       "Founder Podcast Tour Orchestration",
     ],
     summary:
-      "NeoPay needed to establish institutional credibility while positioning itself as the anti-establishment alternative to legacy banks. NoiseCulture orchestrated an unmissable PR campaign that dominated national financial headlines.",
+      "NeoPay needed to establish institutional credibility while positioning itself as the anti-establishment alternative to legacy banks. All Birds Media orchestrated an unmissable PR campaign that dominated national financial headlines.",
     challenge:
       "Traditional media viewed fintech apps with skepticism following market corrections. Breaking through the noise required hard news value, unassailable financial transparency, and a provocative founder narrative.",
     audienceInsight:
@@ -162,7 +162,7 @@ export const caseStudiesData: CaseStudy[] = [
     ],
     testimonial: {
       quote:
-        "The media presence NoiseCulture unlocked for us altered the trajectory of our company. Journalists who had ignored our emails for two years suddenly started calling us for expert commentary.",
+        "The media presence All Birds Media unlocked for us altered the trajectory of our company. Journalists who had ignored our emails for two years suddenly started calling us for expert commentary.",
       author: "Pooja Singhania",
       role: "Chief Operating Officer, NeoPay",
     },
@@ -192,7 +192,7 @@ export const caseStudiesData: CaseStudy[] = [
       "Performance Paid Media Pipeline",
     ],
     summary:
-      "Entering a headphone category dominated by Sony and Apple seemed suicidal. NoiseCulture integrated street-style aesthetics, underground music producer endorsements, and precision performance marketing to position SonicWave as the audio badge of the creative class.",
+      "Entering a headphone category dominated by Sony and Apple seemed suicidal. All Birds Media integrated street-style aesthetics, underground music producer endorsements, and precision performance marketing to position SonicWave as the audio badge of the creative class.",
     challenge:
       "Consumer audio is crowded with spec-heavy marketing. SonicWave had superior custom planar drivers, but technical jargon was failing to convert lifestyle and culture-conscious buyers.",
     audienceInsight:
@@ -231,7 +231,7 @@ export const caseStudiesData: CaseStudy[] = [
     ],
     testimonial: {
       quote:
-        "Every agency pitched us boring studio renders and spec comparisons. NoiseCulture gave us a cultural posture. They turned our hardware into a cult obsession.",
+        "Every agency pitched us boring studio renders and spec comparisons. All Birds Media gave us a cultural posture. They turned our hardware into a cult obsession.",
       author: "Aditya Roy",
       role: "Head of Brand Marketing, SonicWave",
     },
@@ -261,7 +261,7 @@ export const caseStudiesData: CaseStudy[] = [
       "Retail Display Key Visuals",
     ],
     summary:
-      "Volt wanted to shed the neon-green, toxic-waste aesthetics of 2000s energy drinks. NoiseCulture designed an ultra-minimalist, brutalist visual identity inspired by Swiss modernism and industrial typography.",
+      "Volt wanted to shed the neon-green, toxic-waste aesthetics of 2000s energy drinks. All Birds Media designed an ultra-minimalist, brutalist visual identity inspired by Swiss modernism and industrial typography.",
     challenge:
       "The energy drink shelf was an eyesore of aggressive tribal art and aggressive slogans. Volt needed a premium aesthetic that looked at home on a design studio desk or in high-end specialty grocery stores.",
     audienceInsight:
@@ -300,7 +300,7 @@ export const caseStudiesData: CaseStudy[] = [
     ],
     testimonial: {
       quote:
-        "The packaging NoiseCulture created transformed our business overnight. Buyers who ignored us for two years were suddenly calling our distributors demanding shelf stock.",
+        "The packaging All Birds Media created transformed our business overnight. Buyers who ignored us for two years were suddenly calling our distributors demanding shelf stock.",
       author: "Karan Mehta",
       role: "Co-Founder, Volt Energy",
     },
@@ -328,7 +328,7 @@ export const caseStudiesData: CaseStudy[] = [
       "Sales Attribution & Coupon Engine",
     ],
     summary:
-      "In a beauty landscape suffocated by Photoshop and deceptive ring lights, NoiseCulture banned smoothing filters entirely. We partnered with 120 certified skin specialists and micro-creators to showcase real barrier repair.",
+      "In a beauty landscape suffocated by Photoshop and deceptive ring lights, All Birds Media banned smoothing filters entirely. We partnered with 120 certified skin specialists and micro-creators to showcase real barrier repair.",
     challenge:
       "Consumers had developed extreme skepticism toward influencer skincare endorsements due to unrealistic expectations and undisclosed paid partnerships.",
     audienceInsight:
@@ -367,7 +367,7 @@ export const caseStudiesData: CaseStudy[] = [
     ],
     testimonial: {
       quote:
-        "NoiseCulture proved that radical honesty in influencer marketing outperforms slick corporate commercials every single day of the week.",
+        "All Birds Media proved that radical honesty in influencer marketing outperforms slick corporate commercials every single day of the week.",
       author: "Dr. Alisha Kapoor",
       role: "Scientific Lead, Aura Skin Lab",
     },
@@ -395,7 +395,7 @@ export const caseStudiesData: CaseStudy[] = [
       "Conversion Rate Optimized (CRO) Landing Pages",
     ],
     summary:
-      "Apex was burning cash on high CPM ads with stagnant revenue. NoiseCulture took over creative production and algorithmic bidding, dropping customer acquisition cost (CAC) by 42% while scaling monthly spend 5x.",
+      "Apex was burning cash on high CPM ads with stagnant revenue. All Birds Media took over creative production and algorithmic bidding, dropping customer acquisition cost (CAC) by 42% while scaling monthly spend 5x.",
     challenge:
       "Rising privacy restrictions and algorithmic ad auction inflation made Apex's previous static direct-response ads unprofitable, threatening their expansion plans.",
     audienceInsight:
@@ -434,7 +434,7 @@ export const caseStudiesData: CaseStudy[] = [
     ],
     testimonial: {
       quote:
-        "NoiseCulture is the only agency we've ever hired that treats media buying and creative production as two sides of the exact same coin. They are growth machines.",
+        "All Birds Media is the only agency we've ever hired that treats media buying and creative production as two sides of the exact same coin. They are growth machines.",
       author: "Marcus Chen",
       role: "VP of Growth, Apex Pro Training",
     },

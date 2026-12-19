@@ -95,7 +95,7 @@ export function WelcomeScreen() {
           <div className="flex items-center justify-between text-xs font-mono uppercase tracking-[0.25em] text-neutral-400 z-10 w-full">
             <div className="flex items-center gap-3">
               <span className="w-2 h-2 rounded-full bg-[#FFAD32] shadow-[0_0_10px_#FFAD32]" />
-              <span className="font-bold text-white tracking-widest">NOISECULTURE</span>
+              <span className="font-bold text-white tracking-widest">ALL BIRDS MEDIA</span>
               <span className="text-neutral-500 hidden sm:inline">— CREATIVE &amp; GROWTH</span>
             </div>
 
@@ -147,10 +147,10 @@ export function WelcomeScreen() {
                     <span>[ INDEPENDENT AGENCY ]</span>
                   </div>
 
-                  <div className="relative w-64 sm:w-80 md:w-96 aspect-[467/408] my-2 filter drop-shadow-[0_0_40px_rgba(255,173,50,0.18)]">
+                  <div className="relative w-64 sm:w-80 md:w-[400px] aspect-[1494/912] my-2">
                     <Image
-                      src="/brand/lockup-transparent.png"
-                      alt="NoiseCulture"
+                      src="/brand/all-birds-media/cropped/all-birds-media-lockup-dark-bg.png"
+                      alt="All Birds Media"
                       fill
                       priority
                       className="object-contain"
