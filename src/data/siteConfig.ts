@@ -56,7 +56,7 @@ export const siteConfig: SiteConfig = {
   subtagline: "WE MAKE BRANDS UNMISSABLE.",
   description:
     "All Birds Media is an independent culture-driven creative marketing and brand growth agency offering public relations, paid media, meme marketing, influencer marketing, creator management, branding and integrated campaigns.",
-  url: "https://noiseculture.in",
+  url: "https://www.allbirdsmedia.com",
   contact: {
     email: "connect@noiseculture.in",
     phone: "+919352569163",
