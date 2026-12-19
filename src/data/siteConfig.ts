@@ -10,7 +10,7 @@ export interface SiteConfig {
     email: string;
     phone: string;
     phoneDisplay: string;
-    whatsapp: string;
+    whatsapp?: string;
     address: {
       streetAddress: string;
       city: string;
@@ -58,10 +58,9 @@ export const siteConfig: SiteConfig = {
     "All Birds Media is an independent culture-driven creative marketing and brand growth agency offering public relations, paid media, meme marketing, influencer marketing, creator management, branding and integrated campaigns.",
   url: "https://www.allbirdsmedia.com",
   contact: {
-    email: "connect@noiseculture.in",
+    email: "business@allbirdsmedia.com",
     phone: "+919352569163",
     phoneDisplay: "+91 93525 69163",
-    whatsapp: "https://wa.me/919352569163?text=Hi%20All%20Birds%20Media,%20we%20want%20to%20make%20some%20noise",
     address: {
       streetAddress: "Creative Hub, Cyber City, BKC & C-Scheme",
       city: "New Delhi, Mumbai & Jaipur",

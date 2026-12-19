@@ -1,7 +1,7 @@
 import Link from "next/link";
 import Image from "next/image";
 import { siteConfig } from "@/data/siteConfig";
-import { ArrowUpRight, Mail, MessageCircle, MapPin, Instagram, Linkedin } from "lucide-react";
+import { ArrowUpRight, Mail, Phone, MapPin, Instagram, Linkedin } from "lucide-react";
 
 export function Footer() {
   return (
@@ -161,17 +161,8 @@ export function Footer() {
                 href={`tel:${siteConfig.contact.phone}`}
                 className="flex items-center gap-2 hover:text-[#FFAD32] transition-colors"
               >
-                <MessageCircle className="w-4 h-4 text-[#FFAD32]" />
+                <Phone className="w-4 h-4 text-[#FFAD32]" />
                 <span>{siteConfig.contact.phoneDisplay}</span>
-              </a>
-              <a
-                href={siteConfig.contact.whatsapp}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="flex items-center gap-2 hover:text-[#FFAD32] transition-colors"
-              >
-                <MessageCircle className="w-4 h-4 text-[#25D366]" />
-                <span>WhatsApp Live Chat</span>
               </a>
               <div className="flex items-start gap-2 pt-2 text-neutral-400 leading-relaxed">
                 <MapPin className="w-4 h-4 text-[#FFAD32] shrink-0 mt-0.5" />

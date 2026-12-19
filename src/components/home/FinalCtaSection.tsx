@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { motion } from "framer-motion";
-import { ArrowUpRight, Sparkles, MessageCircle } from "lucide-react";
+import { ArrowUpRight, Sparkles, Mail } from "lucide-react";
 import { siteConfig } from "@/data/siteConfig";
 
 export function FinalCtaSection() {
@@ -63,13 +63,11 @@ export function FinalCtaSection() {
           </Link>
 
           <a
-            href={siteConfig.contact.whatsapp}
-            target="_blank"
-            rel="noopener noreferrer"
+            href={`mailto:${siteConfig.contact.email}`}
             className="inline-flex items-center gap-2.5 px-7 py-5 rounded-full bg-white/10 hover:bg-white/20 text-white font-mono text-xs uppercase tracking-wider font-bold transition-all border border-white/10"
           >
-            <MessageCircle className="w-4 h-4 text-[#FFAD32]" />
-            <span>DIRECT WHATSAPP</span>
+            <Mail className="w-4 h-4 text-[#FFAD32]" />
+            <span>{siteConfig.contact.email}</span>
           </a>
         </motion.div>
       </div>

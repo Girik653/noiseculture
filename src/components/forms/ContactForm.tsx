@@ -145,7 +145,7 @@ export function ContactForm() {
 
         <div className="space-y-1.5">
           <label className="text-xs font-mono uppercase tracking-wider text-neutral-400">
-            Phone / WhatsApp (Optional)
+            Phone (Optional)
           </label>
           <input
             type="tel"

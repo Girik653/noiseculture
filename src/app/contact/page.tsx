@@ -1,7 +1,7 @@
 import { Metadata } from "next";
 import { siteConfig } from "@/data/siteConfig";
 import { ContactForm } from "@/components/forms/ContactForm";
-import { Mail, MessageCircle, MapPin, Clock, ArrowUpRight, ShieldCheck, Sparkles } from "lucide-react";
+import { Mail, MapPin, Clock, ArrowUpRight, ShieldCheck, Sparkles } from "lucide-react";
 
 export const metadata: Metadata = {
   title: {
@@ -76,25 +76,6 @@ export default function ContactPage() {
                       Direct Agency Phone
                     </div>
                     <div className="text-sm font-mono text-white group-hover:text-[#FFAD32] transition-colors font-bold">
-                      {siteConfig.contact.phoneDisplay}
-                    </div>
-                  </div>
-                </a>
-
-                <a
-                  href={siteConfig.contact.whatsapp}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="flex items-center gap-4 p-4 rounded-2xl bg-black/50 border border-white/5 hover:border-[#FFAD32] transition-colors group"
-                >
-                  <div className="w-10 h-10 rounded-xl bg-[#25D366]/10 flex items-center justify-center text-[#25D366] group-hover:scale-110 transition-transform shrink-0">
-                    <MessageCircle className="w-5 h-5" />
-                  </div>
-                  <div>
-                    <div className="text-[10px] font-mono text-neutral-400 uppercase">
-                      Live WhatsApp Desk
-                    </div>
-                    <div className="text-sm font-mono text-white group-hover:text-[#25D366] transition-colors font-bold">
                       {siteConfig.contact.phoneDisplay}
                     </div>
                   </div>
